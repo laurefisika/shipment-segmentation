@@ -20,4 +20,4 @@ The plot shows the first two components. K-means used all five, so shipments tha
 
 [View the notebook](shipment_segmentation.ipynb) · [Download the report (.doc)](shipment_segmentation.doc)
 
-To rerun the analysis in Google Colab, upload `datos_envios_logitrans.csv` when prompted. The course dataset is not included. The plots and tables are saved in the notebook.
+To rerun the analysis in [Google Colab](https://colab.research.google.com/github/laurefisika/shipment-segmentation/blob/main/shipment_segmentation.ipynb), upload `datos_envios_logitrans.csv` when prompted. The course dataset is not included. The plots and tables are saved in the notebook.
